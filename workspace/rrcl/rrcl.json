@@ -19,7 +19,7 @@
    "hidden": 0,
    "is_query_report": 0,
    "label": "Docs",
-   "link_count": 1,
+   "link_count": 5,
    "link_type": "DocType",
    "onboard": 0,
    "type": "Card Break"
@@ -33,9 +33,49 @@
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "RRCL Stock Entry",
+   "link_count": 0,
+   "link_to": "RRCL Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "RRCL Item",
+   "link_count": 0,
+   "link_to": "RRCL Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "RRCL Item Category",
+   "link_count": 0,
+   "link_to": "RRCL Item Category",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "RRCL Item Mapping",
+   "link_count": 0,
+   "link_to": "RRCL Item Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
   }
  ],
- "modified": "2025-11-14 23:24:08.888167",
+ "modified": "2025-11-14 23:25:10.375414",
  "modified_by": "Administrator",
  "module": "RRCL",
  "name": "RRCL",
