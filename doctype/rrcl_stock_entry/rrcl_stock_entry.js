@@ -3,7 +3,8 @@ frappe.ui.form.on('RRCL Stock Entry', {
         frm.set_query('rrcl_pr', () => {
             return {
                 filters: {
-                    docstatus: 1
+                    docstatus: 1,
+                    workflow_state: ["!=", "Completed"]
                 }
             }
         })
